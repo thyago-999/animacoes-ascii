@@ -23,6 +23,7 @@ A árvore aparece acima do código que a desenha. **Espaço** pausa, **R** reini
 | Jesus coroado | `py jesus_coroado_ascii.py` | [Cena base com vestes ao vento](jesus_coroado.py) |
 | Natal com neve e fogos | `py natal_ascii_4k.py` | [Original](natal_ascii.py) e [realista](natal_realista_ascii.py) |
 | Pinheiro com código digitado | `py natal.py` | [Luzes, neve e editor](inverno.py) |
+| Trenó de Natal em ASCII | `py treno.py` | [Cenário e rena](ceunoite.py) e [editor e exportação](painel.py) |
 | Caveiras | `py caveiras.py` | Gera a comparação dos três estilos em `work/caveira_estudos.png` |
 | Gesto de silêncio | `py silencio_perfil.py --render` | [Mão de frente](silencio.py) e [mão de perfil](silencio_perfil.py) |
 
@@ -31,6 +32,8 @@ No sistema solar, use as setas para mudar a perspectiva, **+** e **-** para ajus
 Na primeira execução das caveiras, o programa calcula a geometria do crânio e guarda o resultado em `work/bone_field.npy`. Use `py caveiras.py --render` para gerar os três vídeos ou `py silencio.py --render` para a primeira versão do gesto.
 
 ## Vídeos verticais com código
+
+Para exportar o Trenó de Natal em 15 segundos, 1080 × 1920 e 60 fps, execute `py treno.py --exportar treno.mp4`.
 
 Execute os comandos da cena escolhida na ordem indicada, a partir da pasta do projeto. Os vídeos finais ficam em `outputs`. A pasta `work` recebe os arquivos intermediários. A composição do código usa a fonte Consolas do Windows.
 
