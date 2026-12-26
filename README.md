@@ -25,6 +25,7 @@ A árvore aparece acima do código que a desenha. **Espaço** pausa, **R** reini
 | Pinheiro com código digitado | `py natal.py` | [Luzes, neve e editor](inverno.py) |
 | Trenó de Natal em ASCII | `py treno.py` | [Cenário e rena](ceunoite.py) e [editor e exportação](painel.py) |
 | Galáxia espiral em ASCII | `py galaxia.py` | [Braços e estrelas](espiral.py) e [editor e exportação](painel_galaxia.py) |
+| Águas-vivas neon em ASCII | `py aguas_vivas.py` | [Natação e tentáculos](oceano.py) e [editor e exportação](painel_aguas_vivas.py) |
 | Caveiras | `py caveiras.py` | Gera a comparação dos três estilos em `work/caveira_estudos.png` |
 | Gesto de silêncio | `py silencio_perfil.py --render` | [Mão de frente](silencio.py) e [mão de perfil](silencio_perfil.py) |
 
@@ -37,6 +38,8 @@ Na primeira execução das caveiras, o programa calcula a geometria do crânio e
 Para exportar o Trenó de Natal em 15 segundos, 1080 × 1920 e 60 fps, execute `py treno.py --exportar treno.mp4`.
 
 Para exportar a galáxia espiral nos mesmos 15 segundos, 1080 × 1920 e 60 fps, execute `py galaxia.py --exportar galaxia.mp4`. A galáxia gira 37,5° durante o vídeo.
+
+Para exportar as águas-vivas em 15 segundos, 1080 × 1920 e 60 fps, execute `py aguas_vivas.py --exportar aguas_vivas.mp4`.
 
 Execute os comandos da cena escolhida na ordem indicada, a partir da pasta do projeto. Os vídeos finais ficam em `outputs`. A pasta `work` recebe os arquivos intermediários. A composição do código usa a fonte Consolas do Windows.
 
