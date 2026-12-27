@@ -27,6 +27,7 @@ A árvore aparece acima do código que a desenha. **Espaço** pausa, **R** reini
 | Galáxia espiral em ASCII | `py galaxia.py` | [Braços e estrelas](espiral.py) e [editor e exportação](painel_galaxia.py) |
 | Águas-vivas neon em ASCII | `py aguas_vivas.py` | [Natação e tentáculos](oceano.py) e [editor e exportação](painel_aguas_vivas.py) |
 | Sakura em ASCII | `py sakura.py` | [Copa e vento](cerejeira.py), [queda e acúmulo](folhas.py), [cenário](bosque.py) e [editor e exportação](painel_sakura.py) |
+| Carpa koi em ASCII | `py koi.py` | [Natação e rastro](carpa.py), [lago](lago.py) e [editor e exportação](painel_koi.py) |
 | Caveiras | `py caveiras.py` | Gera a comparação dos três estilos em `work/caveira_estudos.png` |
 | Gesto de silêncio | `py silencio_perfil.py --render` | [Mão de frente](silencio.py) e [mão de perfil](silencio_perfil.py) |
 
@@ -43,6 +44,8 @@ Para exportar a galáxia espiral nos mesmos 15 segundos, 1080 × 1920 e 60 fps, 
 Para exportar as águas-vivas em 15 segundos, 1080 × 1920 e 60 fps, execute `py aguas_vivas.py --exportar aguas_vivas.mp4`.
 
 Para exportar a sakura em 15 segundos, 1080 × 1920 e 60 fps, execute `py sakura.py --exportar sakura.mp4`.
+
+Para exportar a carpa koi em 15 segundos, 1080 × 1920 e 60 fps, execute `py koi.py --exportar koi.mp4`.
 
 Execute os comandos da cena escolhida na ordem indicada, a partir da pasta do projeto. Os vídeos finais ficam em `outputs`. A pasta `work` recebe os arquivos intermediários. A composição do código usa a fonte Consolas do Windows.
 
